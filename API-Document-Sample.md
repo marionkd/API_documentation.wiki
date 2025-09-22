@@ -15,10 +15,28 @@ You will need to create a Stripe Account
 * Select a Workspace to store your Stripe API collection or leave as the default My Workspace.
 * Select *Fork Collection*.
 
+### Obtaining the Stripe API Key
+* Logon to Stripe
+* In the search bar type *api keys*
+* In the results select Developers > API Keys
+* Look for the heading Secret Key
+* Select *Reveal Secret Key*
+* Copy the secret key
 
+### Entering the secret key into Postman
+In Postman, one the side bar, select Environment
+Select New Environment and name to reflect the API you are using
+Select under variable and type *secret_key*
+In the variable field, paste the secret key.
+On the right hand side of the page, click on the drop down and change the environment to select the new environment
 
-If you are using Postman you will need to search for  
-To access the API type `https://api.stripe.com`
+### Associate the secret key to the Stripe API
+Select Collections from the sidebar
+Right click over the forked Stripe API collection
+The right-hand of the page will change to should the authorisation screen
+Change the drop down option to Bearer Token
+In the blank box alongside Token type {{ and select secret key from the list.
+
 
 
 ## How to Connect to the Stripe API
