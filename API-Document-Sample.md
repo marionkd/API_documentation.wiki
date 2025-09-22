@@ -24,18 +24,18 @@ You will need to create a Stripe Account
 * Copy the secret key
 
 ### Entering the secret key into Postman
-In Postman, one the side bar, select Environment
-Select New Environment and name to reflect the API you are using
-Select under variable and type *secret_key*
-In the variable field, paste the secret key.
-On the right hand side of the page, click on the drop down and change the environment to select the new environment
+* In Postman, one the side bar, select Environment
+* Select New Environment and name to reflect the API you are using
+* Select under variable and type *secret_key*
+* In the variable field, paste the secret key.
+* On the right hand side of the page, click on the drop down and change the environment to select the new environment
 
 ### Associate the secret key to the Stripe API
-Select Collections from the sidebar
-Right click over the forked Stripe API collection
-The right-hand of the page will change to should the authorisation screen
-Change the drop down option to Bearer Token
-In the blank box alongside Token type {{ and select secret key from the list.
+* Select Collections from the sidebar
+* Right click over the forked Stripe API collection
+* The right-hand of the page will change to should the authorisation screen
+* Change the drop down option to Bearer Token
+* In the blank box alongside Token type {{ and select secret key from the list.
 
 
 
