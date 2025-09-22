@@ -2,9 +2,23 @@ This is a sample to demonstrate how an API might be documented. It is based on t
 
 # Stripe Documentation
 ## Introduction
-What is stripe
-What does this api do
-Why would you use this api
+The Stripe API is organised around REST.  It does not support bulk updates and a request can only work on one request.
+### Prerequisites
+You will need to create a Stripe Account
+
+### Connecting to Postman
+* Set up a Postman account if you do not already have one
+* In the search bar at the top of the screen, type *Stripe Developers*
+* Select to show the Stripe Developers page
+* Right click over the Stripe API top level folder and select *Fork*
+* Type a name that reflects the fork you are creating
+* Select a Workspace to store your Stripe API collection or leave as the default My Workspace.
+* Select *Fork Collection*.
+
+
+
+If you are using Postman you will need to search for  
+To access the API type `https://api.stripe.com`
 
 
 ## How to Connect to the Stripe API
