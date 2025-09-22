@@ -2,7 +2,7 @@ This is a sample to demonstrate how an API might be documented. It is based on t
 
 # Stripe Documentation
 ## Introduction
-The Stripe API is organised around REST.  It does not support bulk updates and a request can only work on one request.
+The Stripe API is organised around REST.  It does not support bulk updates and a you can only work on one object per request.
 ### Prerequisites
 You will need to create a Stripe Account
 
