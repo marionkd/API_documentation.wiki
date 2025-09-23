@@ -1,6 +1,6 @@
 This Wiki explains how to connect the Stripe sample APIs into Postman to demonstrate how this works with other developments so that documentation can be written and tested.
 
-# Stripe Documentation
+# Setting up Postman to test and write API documents
 ## Introduction
 The Stripe API is organised around REST.  It does not support bulk updates and a you can only work on one object per request.
 ### Prerequisites
